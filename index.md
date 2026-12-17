@@ -1,6 +1,6 @@
 # lmhelprs: A collection of helper functions for some common tasks in fitting linear models, mainly by `lm()`
 
-(Version 0.4.5.10, updated on 2026-11-11, [release
+(Version 0.4.6, updated on 2026-12-17, [release
 history](https://sfcheung.github.io/lmhelprs/news/index.html))
 
 A collection of helper functions for multiple regression models fitted

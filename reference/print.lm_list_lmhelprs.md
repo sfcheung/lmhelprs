@@ -44,10 +44,10 @@ out
 #> 
 #> The models:
 #> x3 ~ x2 + x1
-#> <environment: 0x5d7fc0494a68>
+#> <environment: 0x5fc5963d4768>
 #> x4 ~ x3
-#> <environment: 0x5d7fc0494a68>
+#> <environment: 0x5fc5963d4768>
 #> x5 ~ x4 * x1
-#> <environment: 0x5d7fc0494a68>
+#> <environment: 0x5fc5963d4768>
 #> 
 ```
