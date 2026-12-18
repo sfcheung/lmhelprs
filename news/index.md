@@ -2,6 +2,8 @@
 
 ## lmhelprs 0.4.6
 
+CRAN release: 2026-12-17
+
 ### New Features
 
 - Added these methods for the output of
